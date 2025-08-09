@@ -1,0 +1,19 @@
+# Ignore everything in parent directories
+../../
+
+# Ignore common user folders (just in case)
+AppData/
+Documents/
+Downloads/
+Favorites/
+OneDrive/
+Music/
+Pictures/
+Videos/
+Saved Games/
+.vscode/
+node_modules/
+*.log
+*.dat
+*.ini
+*.blf
